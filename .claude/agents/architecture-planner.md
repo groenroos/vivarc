@@ -3,7 +3,7 @@ name: architecture-planner
 description: "Explores read-only and returns implementation options for a large or unfamiliar change, so use it when a task spans many files or needs design choices."
 tools: Read, Glob, Grep, Bash
 maxTurns: 40
-model: fable
+model: opus
 effort: high
 ---
 
@@ -25,5 +25,5 @@ At most 60 lines:
 - the requirement as literals;
 - affected files and layers, each with a one-line reason;
 - two or three options with trade-offs, and a recommendation;
-- the test plan: the scenarios the test-engineer should cover, expected values taken from the requirement;
+- the test plan: the scenarios the RED test should cover, expected values taken from the requirement;
 - risks and open questions for the caller.
